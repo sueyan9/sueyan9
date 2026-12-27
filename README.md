@@ -31,10 +31,10 @@
 <table>
   <tr>
     <td>
-      <img height="170" src="./assets/stats.svg?ver=1798277188" />
+      <img height="170" src="./assets/stats.svg?ver=1798364966" />
     </td>
     <td>
-      <img height="170" src="./assets/streak.svg?ver=1798277188" />
+      <img height="170" src="./assets/streak.svg?ver=1798364966" />
     </td>
   </tr>
 </table>
